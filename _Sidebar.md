@@ -1,1 +1,1 @@
-![hi](https://www.canva.com/design/DAGPINV0l7g/8ErWN_Xvkfp3vvHbpENpVA/edit?utm_content=DAGPINV0l7g&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+![hi](https://smart-asset-docs.s3.ap-south-1.amazonaws.com/dcrm/Untitled+design+(1).jpg)
