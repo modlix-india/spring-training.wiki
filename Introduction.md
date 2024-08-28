@@ -1,6 +1,8 @@
-Dear Interns,
+### Dear Interns,
 
-Welcome to Modlix!
+### Welcome to Modlix!
+***
+
 
 We’re thrilled to have you join our team. At Modlix, we aim to empower businesses with the latest no-code, low-code solutions, making technology accessible to everyone. Whether you’re helping us build applications, design websites, or manage critical functions, know that your contributions are essential to our success.
 
