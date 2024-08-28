@@ -1,4 +1,3 @@
-```markdown
 ## 2. Internship Objectives
 
 ### Learning Goals
@@ -21,4 +20,3 @@ As an intern, you will be expected to:
 - Continuously learn and improve your skills, leveraging the resources provided.
 
 By the end of your internship, you will have a solid foundation in both frontend and backend development, along with practical experience in using industry-standard tools and technologies.
-```
