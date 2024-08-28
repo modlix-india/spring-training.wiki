@@ -7,12 +7,8 @@ During your internship at Modlix, you will gain hands-on experience in both fron
 4. **Frontend Development:** JavaScript, TypeScript, React
 5. **Other Tools:** Git, GitHub, JSON Schema
 
-***
-
 ## Project Overview
 You will be involved in real-world projects that align with our mission of simplifying and accelerating business processes. These projects will allow you to apply what you've learned and contribute to the development of our innovative solutions.
-
-***
 
 ## Expected Contributions
 As an intern, you will be expected to:
@@ -20,7 +16,5 @@ As an intern, you will be expected to:
 2. Apply your knowledge to solve problems and complete tasks assigned to you.
 3. Collaborate with your peers and mentors to deliver high-quality code and solutions.
 4. Continuously learn and improve your skills, leveraging the resources provided.
-
-***
 
 By the end of your internship, you will have a solid foundation in both frontend and backend development, along with practical experience in using industry-standard tools and technologies.
